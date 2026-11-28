@@ -1,0 +1,26 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "drpy_js_18av",
+      "name": "18av",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/18av.js"
+    },
+    {
+      "key": "drpy_js_188ys",
+      "name": "188影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/188影视.js"
+    },
+    {
+      "key": "drpy_js_18ha",
+      "name": "18哈",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/18哈.js"
+    }
+  ]
+}
