@@ -63,6 +63,7 @@
             "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225761/index.m3u8",
             "http://202.120.58.89/hls/cctv5phd.m3u8",
             "http://iptv.tvfix.org/hls/cctv5phd.m3u8",
+            "http://221.226.51.220:50081/newlive/live/hls/7/live.m3u8",
             "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226894/1.m3u8?",
             "http://gslbserv.itv.cmvideo.cn/6000000001000015875/1.m3u8?channel-id=wasusyt&Contentid=6000000001000015875&livemode=1&stbId=3",
             "http://gslbserv.itv.cmvideo.cn/1000000005000265016/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265016&livemode=1&stbId=3"
@@ -400,6 +401,12 @@
       "group": "山西",
       "channels": [
         {
+          "name": "朔州新闻综合",
+          "urls": [
+            "rtmp://124.167.237.85:9935/live/xwzh2_sb"
+          ]
+        },
+        {
           "name": "山西卫视",
           "urls": [
             "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
@@ -536,6 +543,12 @@
           "name": "通化电视台",
           "urls": [
             "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8"
+          ]
+        },
+        {
+          "name": "延边中文综合",
+          "urls": [
+            "https://srs.iybtv.cn/video/YBTV11/index.m3u8"
           ]
         },
         {
