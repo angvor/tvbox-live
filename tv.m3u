@@ -884,7 +884,7 @@ http://seb.sason.top/sc/hsxw_fhd.m3u8
 #EXTINF:-1 group-title="台湾",大爱一台
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
 #EXTINF:-1 group-title="台湾",大爱二台
-http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
+https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 group-title="台湾",大里电视
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 group-title="台湾",探索频道台湾
@@ -909,8 +909,6 @@ https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 http://125.227.210.55:1003/VideoInput/play.ts
 #EXTINF:-1 group-title="台湾",原住民族电视台
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
-#EXTINF:-1 group-title="台湾",MOMO TV
-http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 #EXTINF:-1 group-title="台湾",新唐人亚太
 https://live.ntdtv.com/aplive200/playlist.m3u8
 #EXTINF:-1 group-title="台湾",公视3台
