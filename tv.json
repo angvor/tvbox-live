@@ -292,6 +292,12 @@
           ]
         },
         {
+          "name": "CETV-3",
+          "urls": [
+            "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub"
+          ]
+        },
+        {
           "name": "中国气象",
           "urls": [
             "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8"
