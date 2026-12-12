@@ -1733,12 +1733,6 @@
       "group": "台湾",
       "channels": [
         {
-          "name": "Animax台湾",
-          "urls": [
-            "http://125.227.210.55:3056/VideoInput/play.ts"
-          ]
-        },
-        {
           "name": "AXN台湾",
           "urls": [
             "http://125.227.210.55:4050/VideoInput/play.ts"

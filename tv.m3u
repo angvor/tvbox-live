@@ -867,8 +867,6 @@ https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
 https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 #EXTINF:-1 group-title="香港",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
-#EXTINF:-1 group-title="台湾",Animax台湾
-http://125.227.210.55:3056/VideoInput/play.ts
 #EXTINF:-1 group-title="台湾",AXN台湾
 http://125.227.210.55:4050/VideoInput/play.ts
 #EXTINF:-1 group-title="台湾",美丽人生
