@@ -6,6 +6,20 @@ https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 group-title="央视",CCTV-1
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV-1
+http://202.120.58.89/hls/cctv1.m3u8
+#EXTINF:-1 group-title="央视",CCTV-1
+http://iptv.tvfix.org/hls/cctv1hd.m3u8
+#EXTINF:-1 group-title="央视",CCTV-1
+https://cctvwbndbd.a.bdydns.com/cctvwbnd/cctv1_2/index.m3u8
+#EXTINF:-1 group-title="央视",CCTV-1
+http://58.210.168.86:10800/newlive/live/hls/1/live.m3u8
+#EXTINF:-1 group-title="央视",CCTV-1
+http://221.226.51.220:50081/newlive/live/hls/1/live.m3u8
+#EXTINF:-1 group-title="央视",CCTV-1
+http://124.128.73.58:9901/tsfile/live/0001_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="央视",CCTV-1
+http://61.52.158.169:808/hls/1/index.m3u8
+#EXTINF:-1 group-title="央视",CCTV-1
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?
 #EXTINF:-1 group-title="央视",CCTV-1
 http://gslbserv.itv.cmvideo.cn/6000000001000029752/1.m3u8?channel-id=wasusyt&Contentid=6000000001000029752&livemode=1&stbId=3
