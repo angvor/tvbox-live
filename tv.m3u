@@ -312,7 +312,7 @@ http://gslbserv.itv.cmvideo.cn/6000000001000020451/1.m3u8?channel-id=wasusyt&Con
 #EXTINF:-1 group-title="北京",北京卫视高清
 http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 group-title="北京",北京卡酷少儿
-http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 group-title="北京",北京新闻
 https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
 #EXTINF:-1 group-title="北京",北京科教
