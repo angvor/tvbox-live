@@ -1685,6 +1685,24 @@
           ]
         },
         {
+          "name": "HOY 76",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76"
+          ]
+        },
+        {
+          "name": "HOY 77",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77"
+          ]
+        },
+        {
+          "name": "HOY 78",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78"
+          ]
+        },
+        {
           "name": "HOY资讯台",
           "urls": [
             "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8"
@@ -1706,6 +1724,24 @@
           "name": "美亚电影",
           "urls": [
             "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8"
+          ]
+        },
+        {
+          "name": "now Baogu Movies",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y"
+          ]
+        },
+        {
+          "name": "now Baogu Superstars",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y"
+          ]
+        },
+        {
+          "name": "now Chinese Drama Channel",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama"
           ]
         },
         {
@@ -1761,6 +1797,12 @@
           "urls": [
             "http://php.jdshipin.com/TVOD/iptv.php?id=viutv"
           ]
+        },
+        {
+          "name": "ViuTVsix",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6"
+          ]
         }
       ]
     },
@@ -1789,6 +1831,12 @@
           "name": "Cinemax台湾",
           "urls": [
             "http://125.227.210.55:1001/VideoInput/play.ts"
+          ]
+        },
+        {
+          "name": "CTi Entertainment",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule"
           ]
         },
         {
@@ -1846,9 +1894,21 @@
           ]
         },
         {
+          "name": "EBC Movie",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie"
+          ]
+        },
+        {
           "name": "东森新闻",
           "urls": [
             "http://seb.sason.top/sc/dsxw_fhd.m3u8"
+          ]
+        },
+        {
+          "name": "EBC Variety",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro"
           ]
         },
         {
@@ -1951,6 +2011,30 @@
           "name": "TVBS亚洲",
           "urls": [
             "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8"
+          ]
+        },
+        {
+          "name": "Videoland Drama",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama"
+          ]
+        },
+        {
+          "name": "Videoland Max TV",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule"
+          ]
+        },
+        {
+          "name": "Videoland Movie",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie"
+          ]
+        },
+        {
+          "name": "Videoland Sports",
+          "urls": [
+            "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport"
           ]
         },
         {
