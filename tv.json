@@ -618,7 +618,7 @@
         {
           "name": "哈尔滨新闻综合",
           "urls": [
-            "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594"
+            "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8"
           ]
         },
         {
@@ -1687,19 +1687,19 @@
         {
           "name": "HOY 76",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76"
+            "http://70.39.201.210/gatt?id=gat%3A%3Ahoy76"
           ]
         },
         {
           "name": "HOY 77",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77"
+            "http://70.39.201.210/gatt?id=gat%3A%3Ahoy77"
           ]
         },
         {
           "name": "HOY 78",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78"
+            "http://70.39.201.210/gatt?id=gat%3A%3Ahoy78"
           ]
         },
         {
@@ -1729,19 +1729,19 @@
         {
           "name": "now Baogu Movies",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y"
+            "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y"
           ]
         },
         {
           "name": "now Baogu Superstars",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y"
+            "http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y"
           ]
         },
         {
           "name": "now Chinese Drama Channel",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama"
+            "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama"
           ]
         },
         {
@@ -1801,7 +1801,7 @@
         {
           "name": "ViuTVsix",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6"
+            "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6"
           ]
         }
       ]
@@ -1836,7 +1836,7 @@
         {
           "name": "CTi Entertainment",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule"
+            "http://70.39.201.210/gatt?id=gat%3A%3Acti-yule"
           ]
         },
         {
@@ -1896,7 +1896,7 @@
         {
           "name": "EBC Movie",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie"
+            "http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie"
           ]
         },
         {
@@ -1908,7 +1908,7 @@
         {
           "name": "EBC Variety",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro"
+            "http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro"
           ]
         },
         {
@@ -2016,25 +2016,25 @@
         {
           "name": "Videoland Drama",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama"
+            "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama"
           ]
         },
         {
           "name": "Videoland Max TV",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule"
+            "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule"
           ]
         },
         {
           "name": "Videoland Movie",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie"
+            "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie"
           ]
         },
         {
           "name": "Videoland Sports",
           "urls": [
-            "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport"
+            "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport"
           ]
         },
         {
