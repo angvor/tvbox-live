@@ -951,14 +951,10 @@ https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 group-title="香港",ViuTVsix
 http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
-#EXTINF:-1 group-title="台湾",AXN台湾
-http://125.227.210.55:4050/VideoInput/play.ts
 #EXTINF:-1 group-title="台湾",美丽人生
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 #EXTINF:-1 group-title="台湾",CGNTV中文
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-#EXTINF:-1 group-title="台湾",Cinemax台湾
-http://125.227.210.55:1001/VideoInput/play.ts
 #EXTINF:-1 group-title="台湾",CTi Entertainment
 http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 #EXTINF:-1 group-title="台湾",中天综合
@@ -995,8 +991,6 @@ https://live.streamingfast.net/osmflivech2.m3u8
 https://live.streamingfast.net/osmflivech1.m3u8
 #EXTINF:-1 group-title="台湾",客家电视台
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 group-title="台湾",HBO台湾
-http://125.227.210.55:1003/VideoInput/play.ts
 #EXTINF:-1 group-title="台湾",原住民族电视台
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 #EXTINF:-1 group-title="台湾",新唐人亚太
@@ -1014,7 +1008,7 @@ https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 group-title="台湾",台视
 http://162.19.247.76:22222/live/taishi/index.m3u8
 #EXTINF:-1 group-title="台湾",台视新闻
-https://live.wcetv.com/hls/master-ttvnews.m3u8
+https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 group-title="台湾",TVBS新闻
 http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 #EXTINF:-1 group-title="台湾",TVBS亚洲

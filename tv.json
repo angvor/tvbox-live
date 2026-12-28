@@ -1810,12 +1810,6 @@
       "group": "台湾",
       "channels": [
         {
-          "name": "AXN台湾",
-          "urls": [
-            "http://125.227.210.55:4050/VideoInput/play.ts"
-          ]
-        },
-        {
           "name": "美丽人生",
           "urls": [
             "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8"
@@ -1825,12 +1819,6 @@
           "name": "CGNTV中文",
           "urls": [
             "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8"
-          ]
-        },
-        {
-          "name": "Cinemax台湾",
-          "urls": [
-            "http://125.227.210.55:1001/VideoInput/play.ts"
           ]
         },
         {
@@ -1942,12 +1930,6 @@
           ]
         },
         {
-          "name": "HBO台湾",
-          "urls": [
-            "http://125.227.210.55:1003/VideoInput/play.ts"
-          ]
-        },
-        {
           "name": "原住民族电视台",
           "urls": [
             "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8"
@@ -1998,7 +1980,7 @@
         {
           "name": "台视新闻",
           "urls": [
-            "https://live.wcetv.com/hls/master-ttvnews.m3u8"
+            "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8"
           ]
         },
         {
