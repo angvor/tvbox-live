@@ -931,6 +931,8 @@ http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
 #EXTINF:-1 group-title="香港",now Chinese Drama Channel
 http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
+#EXTINF:-1 group-title="香港",Pearl
+http://27.41.251.17:1080/hls/568/index.m3u8
 #EXTINF:-1 group-title="香港",宠物俱乐部
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="香港",凤凰中文
@@ -993,6 +995,8 @@ https://live.streamingfast.net/osmflivech1.m3u8
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 #EXTINF:-1 group-title="台湾",原住民族电视台
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
+#EXTINF:-1 group-title="台湾",MTV
+http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
 #EXTINF:-1 group-title="台湾",新唐人亚太
 https://live.ntdtv.com/aplive200/playlist.m3u8
 #EXTINF:-1 group-title="台湾",公视3台
